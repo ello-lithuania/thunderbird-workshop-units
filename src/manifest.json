@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "description": "__MSG_description__",
+  "version": "1.0.0",
+  "author": "Justas Arbatauskis",
+  "homepage_url": "https://dirbtuvems.lt/",
+  "default_locale": "en",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "workshop-units@dirbtuvems.lt",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": [
+    "compose",
+    "messagesRead",
+    "scripting"
+  ],
+  "icons": {
+    "32": "icons/icon-32.png",
+    "64": "icons/icon-64.png",
+    "128": "icons/icon-128.png"
+  },
+  "compose_action": {
+    "default_title": "__MSG_name__",
+    "default_icon": {
+      "32": "icons/icon-32.png",
+      "64": "icons/icon-64.png"
+    },
+    "default_popup": "popup.html?in=compose"
+  },
+  "message_display_action": {
+    "default_title": "__MSG_name__",
+    "default_icon": {
+      "32": "icons/icon-32.png",
+      "64": "icons/icon-64.png"
+    },
+    "default_popup": "popup.html?in=message"
+  }
+}

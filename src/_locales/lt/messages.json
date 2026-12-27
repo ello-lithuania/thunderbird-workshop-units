@@ -1,0 +1,54 @@
+{
+  "name": {
+    "message": "Dirbtuvių vienetai"
+  },
+  "description": {
+    "message": "Perskaičiuoja laiškuose esančius matmenis tarp colių, svarų, psi, ft-lb ir metrinių vienetų, rezultatą įrašo skliausteliuose."
+  },
+  "quick": {
+    "message": "Perskaičiuoti matmenį"
+  },
+  "example": {
+    "message": "3/4 in, 80 ft-lb, 2,5 bar…"
+  },
+  "insert": {
+    "message": "Įterpti"
+  },
+  "copy": {
+    "message": "Kopijuoti"
+  },
+  "copied": {
+    "message": "Nukopijuota"
+  },
+  "inYourMessage": {
+    "message": "Jūsų laiške"
+  },
+  "inThisMessage": {
+    "message": "Šiame laiške"
+  },
+  "nothingToAdd": {
+    "message": "Kol kas nėra ką perskaičiuoti. Parašykite matmenį, pavyzdžiui, 1 1/2 in arba 40 mm."
+  },
+  "nothingFound": {
+    "message": "Šiame laiške matmenų nėra."
+  },
+  "add": {
+    "message": "Įrašyti"
+  },
+  "addAll": {
+    "message": "Įrašyti visus skliausteliuose"
+  },
+  "addOne": {
+    "message": "Įrašyti $RESULT$ po $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1",
+        "example": "3/4 in"
+      },
+      "result": {
+        "content": "$2",
+        "example": "19.05 mm"
+      }
+    }
+  }
+}

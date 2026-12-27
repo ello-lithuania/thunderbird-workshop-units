@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "Workshop Units",
+    "description": "Name of the add-on."
+  },
+  "description": {
+    "message": "Converts the measurements in your e-mails between inches, pounds, psi, ft-lb and metric units, and adds the result in brackets.",
+    "description": "Shown in the add-ons manager."
+  },
+  "quick": {
+    "message": "Convert a measurement",
+    "description": "Label of the text field."
+  },
+  "example": {
+    "message": "3/4 in, 80 ft-lb, 2.5 bar…",
+    "description": "Placeholder of the text field."
+  },
+  "insert": {
+    "message": "Insert",
+    "description": "Puts the result at the cursor."
+  },
+  "copy": {
+    "message": "Copy",
+    "description": "Copies the result."
+  },
+  "copied": {
+    "message": "Copied",
+    "description": "After the result was copied."
+  },
+  "inYourMessage": {
+    "message": "In your message",
+    "description": "Heading above the measurements in the message being written."
+  },
+  "inThisMessage": {
+    "message": "In this message",
+    "description": "Heading above the measurements in the message being read."
+  },
+  "nothingToAdd": {
+    "message": "Nothing to convert yet. Write a measurement, such as 1 1/2 in or 40 mm.",
+    "description": "No measurement in the message being written."
+  },
+  "nothingFound": {
+    "message": "No measurements in this message.",
+    "description": "No measurement in the message being read."
+  },
+  "add": {
+    "message": "Add",
+    "description": "Button next to a measurement."
+  },
+  "addAll": {
+    "message": "Add all in brackets",
+    "description": "Button below the list."
+  },
+  "addOne": {
+    "message": "Add $RESULT$ after $SOURCE$",
+    "description": "Read by screen readers.",
+    "placeholders": {
+      "source": {
+        "content": "$1",
+        "example": "3/4 in"
+      },
+      "result": {
+        "content": "$2",
+        "example": "19.05 mm"
+      }
+    }
+  }
+}
